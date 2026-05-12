@@ -5,7 +5,6 @@ __pycache__/
 .mypy_cache/
 data/
 *.db
-pylint.txt
 .env
 .idea/
 .vscode/
