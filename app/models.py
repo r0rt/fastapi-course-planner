@@ -55,7 +55,7 @@ class Enrollment(Base):
     course_id: Mapped[int] = mapped_column(ForeignKey("courses.id", ondelete="CASCADE"))
     status: Mapped[str] = mapped_column(String(32), default="active")
     created_at: Mapped[dt.datetime] = mapped_column(
-        DateTime(timezone=True), default=lambda: dt.datetime.now(dt.UTC)
+        DateTime(timezone=True), default=lambda: dt.datetime.now(dt.timezone.utc)
     )
 
     user: Mapped[User] = relationship(back_populates="enrollments")
