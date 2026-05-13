@@ -83,6 +83,6 @@ pytest -q
 | Тесты TestClient                     | каталог `tests/`                                        |
 | `requirements.txt`                   | в корне                                                 |
 | `docker-compose.yml`                 | PostgreSQL для клиент-серверной СУБД                    |
-| Git                                  | выполните `git init`, осмысленные коммиты, ветка `main` |
+| Git                                  | репозиторий на GitHub, ветка main, история коммитов — по ссылке |
 
 
